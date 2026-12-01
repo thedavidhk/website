@@ -16,8 +16,11 @@ What I value most in software is clarity. Clean interfaces that hide complexity.
 systems manageable. I'd rather remove code than add it — the best abstraction is often the one that lets you delete
 something.
 
-I use AI tools where they genuinely help, and I treat them like any other dependency: powerful when understood, risky
-when trusted blindly. The judgment still has to stay with the engineer.
+AI coding agents are one of the most interesting shifts I've seen in how software gets built, and I enjoy figuring out
+where they genuinely make a difference. Over the past year, I've coordinated the adoption of agentic coding in my team, working on a large
+legacy codebase with strict quality standards. That includes building tooling to sandbox AI agents safely and to declare
+project harnesses—rules, skills, guidelines—for my team and others in the company. The more capable the agents get, the
+clearer it becomes: the judgment, and the understanding of the code, still have to stay with the engineers.
 
 ## Background
 
@@ -55,6 +58,7 @@ alone, but from the trade-offs and constraints around it.
 <span class="tag">Systems Programming</span>
 <span class="tag">Software Design</span>
 <span class="tag">Developer Tooling</span>
+<span class="tag">Agentic Coding Workflows</span>
 </div>
 </div>
 
