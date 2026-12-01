@@ -1,7 +1,7 @@
 +++
 title = "Agents Write the Code. Who Understands It?"
 date = 2026-11-28
-description = "Better harnesses improve the code agents write. They can't keep your team understanding it. Lessons from agentic coding in a large legacy codebase."
+description = "Better harnesses improve the code agents write. They can't keep your team understanding it. Lessons from agentic coding in a large, established codebase."
 draft = false
 
 [taxonomies]
@@ -64,8 +64,8 @@ direction: refactoring-related changes dropped from 25% to under 10% between 202
 rose. Agents happily add; they rarely consolidate.
 
 That's tech debt of a particularly nasty kind. Better models make each change look better. They don't stop the team's
-capacity to maintain the system from quietly shrinking. In a legacy codebase that has to meet strict quality standards,
-that capacity is the whole point.
+capacity to maintain the system from quietly shrinking. In a long-lived codebase that has to meet strict quality
+standards, that capacity is the whole point.
 
 The question I've started asking is simple: **would we want to own this in two years?** And would anyone on the team be
 able to?
@@ -123,7 +123,7 @@ while it works.** Here's what that looks like for us.
 
 **Review the plan's touch points.** Before the agent writes code, have it list what it intends to change: which
 modules, which interfaces, which tests. The plan can be a few bullet points—its most valuable part is that list. In a
-legacy codebase, the moment you see the agent planning to modify *that* file, the one everyone is afraid of, is the
+large codebase, the moment you see the agent planning to modify a core module that half the system depends on is the
 moment to step in.
 
 **Review the skeleton before the flesh.** This is the practice we're converging on, and the one I'd recommend most. The

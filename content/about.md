@@ -17,9 +17,9 @@ systems manageable. I'd rather remove code than add it — the best abstraction 
 something.
 
 AI coding agents are one of the most interesting shifts I've seen in how software gets built, and I enjoy figuring out
-where they genuinely make a difference. Over the past year, I've coordinated the adoption of agentic coding in my team, working on a large
-legacy codebase with strict quality standards. That includes building tooling to sandbox AI agents safely and to declare
-project harnesses—rules, skills, guidelines—for my team and others in the company. The more capable the agents get, the
+where they genuinely make a difference. Over the past year, I've coordinated the adoption of agentic coding in my team,
+working on a large, established codebase with strict quality standards. That includes building tooling to sandbox AI
+agents safely and to declare project harnesses—rules, skills, guidelines—for my team and others in the company. The more capable the agents get, the
 clearer it becomes: the judgment, and the understanding of the code, still have to stay with the engineers.
 
 ## Background
