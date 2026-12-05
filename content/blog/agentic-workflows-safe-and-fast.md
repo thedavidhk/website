@@ -8,6 +8,8 @@ draft = false
 tags = ["agentic-coding", "sandboxing"]
 +++
 
+*Part 2 of a series on agentic workflows. Previous: [Agents Write the Code. Who Understands It?](@/blog/agentic-workflows-review-as-harness.md)*
+
 Picture the twentieth permission prompt of the hour. The agent wants to run something with a pipe and a `sed` in it that
 you don't fully parse. You click "Allow." Of course you do—Anthropic's telemetry showed that users
 [approved roughly 93%](https://www.anthropic.com/research/how-we-contain-claude) of Claude Code's permission prompts.

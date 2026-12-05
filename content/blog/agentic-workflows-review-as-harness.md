@@ -8,6 +8,8 @@ draft = false
 tags = ["agentic-coding", "code-review"]
 +++
 
+*Part 1 of a series on agentic workflows. Next: [Stop Clicking 'Allow'](@/blog/agentic-workflows-safe-and-fast.md).*
+
 Picture the merge request.
 
 3,800 lines across 46 files. CI is green. The description was written by the same agent that wrote the code, and it
